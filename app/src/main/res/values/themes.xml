@@ -1,0 +1,8 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- App主题，继承自 Material3 或兼容主题 -->
+    <style name="Theme.LanMusicPlayer" parent="android:Theme.Material.Light.NoActionBar">
+        <!-- 自定义颜色等属性（可选） -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
